@@ -37,7 +37,10 @@ export default function Install() {
               <span>Put it in Applications before enabling “Start at login”</span>
             </li>
           </ul>
-          <p className="fineprint">No release published yet? Build from source — it takes about a minute.</p>
+          <p className="fineprint">
+            Version 1.0.0 · Ad-hoc signed — if macOS blocks the first launch, right-click PasteUp.app → Open, or allow
+            it in System Settings → Privacy &amp; Security.
+          </p>
         </article>
 
         <article className="card install-card">
