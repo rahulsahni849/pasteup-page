@@ -1,4 +1,5 @@
 import Logo from './Logo.jsx'
+import { PAGE_REPO_URL, RELEASES_URL } from '../config.js'
 
 export default function Footer() {
   return (
@@ -20,8 +21,8 @@ export default function Footer() {
           <a href="#privacy">Privacy</a>
           <a href="#install">Install</a>
           <a href="#faq">FAQ</a>
-          <a href="https://github.com/rahulsahni849/pasteup">GitHub</a>
-          <a href="https://github.com/rahulsahni849/pasteup/releases">Releases</a>
+          <a href={PAGE_REPO_URL}>GitHub</a>
+          <a href={RELEASES_URL}>Releases</a>
         </nav>
       </div>
       <div className="container footer-bottom">

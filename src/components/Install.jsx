@@ -1,4 +1,5 @@
 import Icon from './Icon.jsx'
+import { APP_DOWNLOAD_URL, RELEASE_NOTES_URL } from '../config.js'
 
 export default function Install() {
   return (
@@ -6,7 +7,9 @@ export default function Install() {
       <div className="section-head">
         <p className="eyebrow">Install</p>
         <h2>Up and running in a minute.</h2>
-        <p className="section-sub">PasteUp is a native Mac app. Download a build, or compile it yourself from source.</p>
+        <p className="section-sub">
+          PasteUp is a native Mac app. Download the latest build, drop it in Applications, and press ⌥V.
+        </p>
       </div>
 
       <div className="install-grid">
@@ -16,30 +19,28 @@ export default function Install() {
           </span>
           <h3>Download the app</h3>
           <p>
-            Grab the latest build from GitHub Releases, unzip it, and drag <strong>PasteUp</strong> into your
-            Applications folder.
+            Grab the latest build, unzip it, and drag <strong>PasteUp</strong> into your Applications folder.
           </p>
-          <a className="btn btn-primary" href="https://github.com/rahulsahni849/pasteup/releases/latest">
-            Download from GitHub Releases
+          <a className="btn btn-primary" href={APP_DOWNLOAD_URL}>
+            Download PasteUp for macOS
             <Icon name="arrow" />
           </a>
           <ul className="check-list small">
             <li>
               <Icon name="check" />
-              <span>macOS 13 Ventura or later</span>
+              <span>macOS 13 Ventura or later · Apple silicon</span>
             </li>
             <li>
               <Icon name="check" />
-              <span>Auto-paste needs Accessibility permission in System Settings</span>
+              <span>Version 1.0.0 · 211 KB zip</span>
             </li>
             <li>
               <Icon name="check" />
-              <span>Put it in Applications before enabling “Start at login”</span>
+              <span>Ad-hoc signed — right-click PasteUp.app → Open if macOS blocks the first launch</span>
             </li>
           </ul>
           <p className="fineprint">
-            Version 1.0.0 · Ad-hoc signed — if macOS blocks the first launch, right-click PasteUp.app → Open, or allow
-            it in System Settings → Privacy &amp; Security.
+            <a href={RELEASE_NOTES_URL}>Read the 1.0.0 release notes →</a>
           </p>
         </article>
 
@@ -47,29 +48,28 @@ export default function Install() {
           <span className="icon-tile tint-teal">
             <Icon name="keyboard" />
           </span>
-          <h3>Build from source</h3>
-          <p>
-            Clone the repo and run the bundle script to produce a signed <code>PasteUp.app</code> in <code>dist/</code>.
-          </p>
-          <pre
-            className="codeblock"
-            tabIndex={0}
-            aria-label="Terminal commands to build PasteUp from source"
-          >
-            <code>{`git clone https://github.com/rahulsahni849/pasteup.git
-cd pasteup
-./scripts/bundle.sh
-open dist/PasteUp.app`}</code>
-          </pre>
+          <h3>After you install</h3>
+          <p>PasteUp lives in your menu bar. A few quick tips to get the most out of it:</p>
           <ul className="check-list small">
             <li>
               <Icon name="check" />
-              <span>Needs Xcode 16 or the Swift 6 toolchain</span>
+              <span>
+                Press <code>⌥V</code> anywhere to open history; type to search, <code>↑</code>/<code>↓</code> to pick,{' '}
+                <code>↵</code> to paste
+              </span>
+            </li>
+            <li>
+              <Icon name="check" />
+              <span>Auto-paste needs Accessibility permission — PasteUp asks when you turn it on in Settings</span>
+            </li>
+            <li>
+              <Icon name="check" />
+              <span>Move PasteUp.app to Applications before turning on Start at login</span>
             </li>
             <li>
               <Icon name="check" />
               <span>
-                Run <code>swift test</code> to verify the build
+                History never leaves your Mac — it lives in <code>~/Library/Application Support/PasteUp</code>
               </span>
             </li>
           </ul>

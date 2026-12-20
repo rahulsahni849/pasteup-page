@@ -1,5 +1,6 @@
 import Icon from './Icon.jsx'
 import PanelMock from './PanelMock.jsx'
+import { APP_DOWNLOAD_URL } from '../config.js'
 
 export default function Hero() {
   return (
@@ -19,13 +20,12 @@ export default function Hero() {
           with a single keystroke.
         </p>
         <div className="hero-actions">
-          <a className="btn btn-primary" href="https://github.com/rahulsahni849/pasteup/releases/latest">
+          <a className="btn btn-primary" href={APP_DOWNLOAD_URL}>
             <Icon name="clipboard" />
             Download for macOS
           </a>
-          <a className="btn btn-secondary" href="https://github.com/rahulsahni849/pasteup">
-            View on GitHub
-            <Icon name="arrow" />
+          <a className="btn btn-secondary" href="#how-it-works">
+            See how it works
           </a>
         </div>
         <ul className="hero-meta">

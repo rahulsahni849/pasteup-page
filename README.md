@@ -27,6 +27,7 @@ public/favicon.svg            site icon
 public/assets/                put screenshots here (see below)
 src/main.jsx                  React entry
 src/App.jsx                   page assembly
+src/config.js                 repo, release, and download URLs
 src/styles.css                all styling
 src/components/
   IconSprite.jsx              inline SVG symbol sprite
@@ -53,6 +54,19 @@ Copy lives in plain arrays at the top of each component file, so edits stay simp
 1. Save images to `public/assets/panel.png` and `public/assets/settings.png` (any names work if you update `Screenshots.jsx`).
 2. In `src/App.jsx`, uncomment the `Screenshots` import and `<Screenshots />`.
 3. Styling for the section (`.shots`, `.shot`) is already in `src/styles.css`.
+
+## Downloads and release links
+
+Download, release-notes, and repository URLs are centralized in `src/config.js`:
+
+```js
+export const PAGE_REPO_URL = 'https://github.com/rahulsahni849/pasteup-page'
+export const RELEASES_URL = `${PAGE_REPO_URL}/releases`
+export const RELEASE_NOTES_URL = `${PAGE_REPO_URL}/releases/tag/v1.0.0`
+export const APP_DOWNLOAD_URL = `${PAGE_REPO_URL}/releases/download/v1.0.0/PasteUp-1.0.0.zip`
+```
+
+The macOS app binary (`PasteUp-1.0.0.zip`) is attached to this repo's `v1.0.0` release so downloads are public while the app source repo stays private. When shipping a new version, create a new release here with the new `PasteUp-<version>.zip` asset and update these constants.
 
 ## Deploy to GitHub Pages
 

@@ -1,5 +1,6 @@
 import Icon from './Icon.jsx'
 import Logo from './Logo.jsx'
+import { PAGE_REPO_URL } from '../config.js'
 
 export default function Header() {
   return (
@@ -16,7 +17,7 @@ export default function Header() {
           <a href="#install">Install</a>
           <a href="#faq">FAQ</a>
         </div>
-        <a className="btn btn-quiet btn-small nav-cta" href="https://github.com/rahulsahni849/pasteup">
+        <a className="btn btn-quiet btn-small nav-cta" href={PAGE_REPO_URL}>
           <Icon name="github" />
           GitHub
         </a>
