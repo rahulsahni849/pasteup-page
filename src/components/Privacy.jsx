@@ -2,9 +2,10 @@ import Icon from './Icon.jsx'
 
 const promises = [
   'No account, no cloud sync, no telemetry',
-  'No network access — everything is processed on-device',
+  'Clipboard history is processed and stored on-device',
+  'Optional Check for Updates only contacts GitHub when you ask',
   'Password-manager copies marked concealed or transient are skipped',
-  'Stored locally as plain JSON and image/file snapshots',
+  'Stored locally as JSON plus image PNGs; files are path references only',
   'Pause monitoring from the menu bar, or clear all history in Settings',
 ]
 

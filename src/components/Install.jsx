@@ -1,5 +1,5 @@
 import Icon from './Icon.jsx'
-import { APP_DOWNLOAD_URL, RELEASE_NOTES_URL } from '../config.js'
+import { APP_DOWNLOAD_URL, APP_VERSION, RELEASE_NOTES_URL } from '../config.js'
 
 export default function Install() {
   return (
@@ -8,7 +8,7 @@ export default function Install() {
         <p className="eyebrow">Install</p>
         <h2>Up and running in a minute.</h2>
         <p className="section-sub">
-          PasteUp is a native Mac app. Download the latest build, drop it in Applications, and press ⌥V.
+          PasteUp is a native Mac app. Download the DMG, drag it into Applications, and press ⌥V.
         </p>
       </div>
 
@@ -19,11 +19,11 @@ export default function Install() {
           </span>
           <h3>Download the app</h3>
           <p>
-            Grab the latest build, unzip it, and drag <strong>PasteUp</strong> into your Applications folder.
+            Open the disk image and drag <strong>PasteUp</strong> onto the Applications shortcut.
           </p>
           <a className="btn btn-primary" href={APP_DOWNLOAD_URL}>
-            Download PasteUp for macOS
-            <Icon name="arrow" />
+            <Icon name="download" />
+            <span>Download for macOS</span>
           </a>
           <ul className="check-list small">
             <li>
@@ -32,15 +32,18 @@ export default function Install() {
             </li>
             <li>
               <Icon name="check" />
-              <span>Version 1.0.0 · 211 KB zip</span>
+              <span>Version {APP_VERSION} · DMG installer</span>
             </li>
             <li>
               <Icon name="check" />
-              <span>Ad-hoc signed — right-click PasteUp.app → Open if macOS blocks the first launch</span>
+              <span>
+                Currently ad-hoc signed — if macOS blocks the first launch, right-click PasteUp.app → Open (Developer ID
+                notarization coming next)
+              </span>
             </li>
           </ul>
           <p className="fineprint">
-            <a href={RELEASE_NOTES_URL}>Read the 1.0.0 release notes →</a>
+            <a href={RELEASE_NOTES_URL}>Read the {APP_VERSION} release notes →</a>
           </p>
         </article>
 
@@ -64,13 +67,17 @@ export default function Install() {
             </li>
             <li>
               <Icon name="check" />
-              <span>Move PasteUp.app to Applications before turning on Start at login</span>
+              <span>Keep PasteUp.app in Applications before turning on Start at login</span>
             </li>
             <li>
               <Icon name="check" />
               <span>
                 History never leaves your Mac — it lives in <code>~/Library/Application Support/PasteUp</code>
               </span>
+            </li>
+            <li>
+              <Icon name="check" />
+              <span>Menu bar → Check for Updates… when you want to see if a newer release is out</span>
             </li>
           </ul>
         </article>

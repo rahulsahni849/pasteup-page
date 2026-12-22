@@ -2,7 +2,7 @@ const faqs = [
   {
     question: 'Does PasteUp need an internet connection?',
     answer:
-      'No. PasteUp never makes network requests. Copying, searching, file snapshots, and storage all happen on your Mac.',
+      'Not for everyday use. Clipboard capture, search, pin, paste, and storage all happen on your Mac with no account and no telemetry. The only optional network use is Check for Updates… (menu bar or About), which asks GitHub for the latest release when you click it.',
   },
   {
     question: 'Why does auto-paste ask for Accessibility permission?',
@@ -14,9 +14,9 @@ const faqs = [
     answer: (
       <>
         History lives in <code>~/Library/Application Support/PasteUp/</code>: <code>history.json</code> for the item
-        list, <code>images/</code> for copied images, and <code>files/</code> for snapshotted files (up to 100&nbsp;MB
-        per file). Larger files and folders are referenced by their original path. Use Settings → Storage → Reveal in
-        Finder, or Clear All History to wipe everything.
+        list and <code>images/</code> for copied images. Files and folders are stored as path, name, and size only —
+        PasteUp never copies file contents into its data folder, so originals must stay put to paste from history. Use
+        Settings → Storage → Reveal in Finder, or Clear All History to wipe everything.
       </>
     ),
   },

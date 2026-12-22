@@ -5,7 +5,7 @@ const features = [
     icon: 'layers',
     tint: 'tint-violet',
     title: 'Every kind of copy',
-    body: 'Text, links, images, and files from any app. Copied files are snapshotted in app storage and pasted back as real files — even if the original is moved or deleted.',
+    body: 'Text, links, images, and files from any app. Copied files stay as path references and paste back as real file URLs — as long as they remain at their original location.',
   },
   {
     icon: 'search',
@@ -23,19 +23,19 @@ const features = [
     icon: 'keyboard',
     tint: 'tint-blue',
     title: 'Built for the keyboard',
-    body: 'Arrows to move, ↵ to paste, ⌘P to pin, ⌘⌫ to delete, Esc to close. Or click the menu bar icon whenever you feel like using the mouse.',
+    body: 'Arrows to move, ↵ to paste, ⌘P to pin, ⌘⌫ to delete, Esc to close. Hover for a full preview, or click the menu bar icon whenever you feel like using the mouse.',
   },
   {
     icon: 'lock',
     tint: 'tint-green',
     title: 'Private by design',
-    body: 'History lives only on your Mac. No account, no cloud, no network calls — and copies marked concealed by password managers are ignored automatically.',
+    body: 'History lives only on your Mac. No account, no cloud, no telemetry — and copies marked concealed by password managers are ignored automatically.',
   },
   {
     icon: 'clipboard',
     tint: 'tint-pink',
     title: 'Native all the way down',
-    body: 'A lightweight menu bar app written in Swift and SwiftUI. Adjustable history size, start at login, and snapshots up to 100\u00a0MB per copied file.',
+    body: 'A lightweight menu bar app written in Swift and SwiftUI. Adjustable history size, start at login, first-launch setup, and a manual check for updates when you want one.',
   },
 ]
 

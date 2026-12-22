@@ -58,6 +58,11 @@ export default function IconSprite() {
         <path d="M7 17 17 7" />
         <path d="M8 7h9v9" />
       </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 4v11" />
+        <path d="m7.5 10.5 4.5 4.5 4.5-4.5" />
+        <path d="M5 19.5h14" />
+      </symbol>
       <symbol id="i-clipboard" viewBox="0 0 24 24">
         <rect x="5" y="4.5" width="14" height="16.5" rx="2.5" />
         <path d="M9 4.5v-1h6v1" />

@@ -4,17 +4,23 @@ export default function Screenshots() {
   return (
     <section className="section container" id="screenshots">
       <div className="section-head">
-        <p className="eyebrow">Screenshots</p>
-        <h2>Take a look around.</h2>
+        <p className="eyebrow">Screenshot</p>
+        <h2>Everything you copy, in one glance.</h2>
+        <p className="section-sub">
+          Text, links, images, PDFs, videos, audio clips, Markdown files, and folders — organized and searchable with
+          one shortcut.
+        </p>
       </div>
-      <div className="shots">
+      <div className="shots shots-single">
         <figure className="shot">
-          <img src={`${base}assets/panel.png`} alt="PasteUp clipboard history panel over the desktop" loading="lazy" />
-          <figcaption>The history panel, one ⌥V away.</figcaption>
-        </figure>
-        <figure className="shot">
-          <img src={`${base}assets/settings.png`} alt="PasteUp settings window" loading="lazy" />
-          <figcaption>Shortcut, history size, auto-paste, and storage in one place.</figcaption>
+          <img
+            src={`${base}assets/overview.png`}
+            width="466"
+            height="566"
+            alt="PasteUp clipboard history panel showing text, images, links, PDF, video, audio, markdown, and folder items"
+            loading="lazy"
+          />
+          <figcaption>The real history panel, one ⌥V away.</figcaption>
         </figure>
       </div>
     </section>

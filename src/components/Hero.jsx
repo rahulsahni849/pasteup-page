@@ -1,15 +1,12 @@
 import Icon from './Icon.jsx'
-import PanelMock from './PanelMock.jsx'
 import { APP_DOWNLOAD_URL } from '../config.js'
+
+const base = import.meta.env.BASE_URL
 
 export default function Hero() {
   return (
     <section className="hero container" id="top">
       <div className="hero-copy">
-        <p className="eyebrow">
-          <span className="eyebrow-dot" aria-hidden="true" />
-          Clipboard History for macOS
-        </p>
         <h1>
           Paste anything
           <br />
@@ -21,8 +18,8 @@ export default function Hero() {
         </p>
         <div className="hero-actions">
           <a className="btn btn-primary" href={APP_DOWNLOAD_URL}>
-            <Icon name="clipboard" />
-            Download for macOS
+            <Icon name="download" />
+            <span>Download for macOS</span>
           </a>
           <a className="btn btn-secondary" href="#how-it-works">
             See how it works
@@ -31,7 +28,7 @@ export default function Hero() {
         <ul className="hero-meta">
           <li>macOS 13 or later</li>
           <li>Native Swift &amp; SwiftUI</li>
-          <li>Local &amp; offline</li>
+          <li>Local-first · no telemetry</li>
         </ul>
       </div>
 
@@ -40,7 +37,14 @@ export default function Hero() {
           <kbd>⌥</kbd>
           <kbd>V</kbd>
         </div>
-        <PanelMock />
+        <img
+          className="hero-screenshot"
+          src={`${base}assets/overview.png`}
+          width="466"
+          height="566"
+          alt="PasteUp clipboard history panel showing text, images, links, PDF, video, audio, markdown, and folder items"
+          decoding="async"
+        />
       </div>
     </section>
   )
